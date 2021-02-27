@@ -31,4 +31,14 @@ Welcome to the Assignment-1 wiki!
 ### 15. รอจนเสร็จ
 <img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/15.png" width="500"><br>
 ### 16. สามารถเริ่มการใช้งาน Jenkins ได้โดยกด Start using Jenkins
-<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/16.png" width="500"><br>
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/16.png" width="500"><br><br><br>
+
+## Pull-Code ดึงไฟล์จาก github เข้า Jenkins
+### 1. สร้าง Item จากเมนู "New Item" ด้านซ้าย แล้วกรอกชื่อ Item ตามต้องการ จากนั้นเลือก Freestyle project
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/17.png" width="500"><br>
+### 2. ในส่วนของ Source Code Management ติ๊กเลือก Git แล้วกรอก URL ของ Repository ที่ต้องการดึงไฟล์ <br> จากนั้นกำหนด Branch เป็น main แล้ว Save
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/18.png" width="500"><br>
+### 3. กด Build Now เพื่อเริ่มรัน Item จากการตั้งค่าก่อนหน้า
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/19.png" width="500"><br>
+### 4. สามารถดูไฟล์ที่ดึงมาได้ที่เมนู Workspace
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/21.png" width="500"><br>
