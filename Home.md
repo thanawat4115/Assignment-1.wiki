@@ -41,4 +41,32 @@ Welcome to the Assignment-1 wiki!
 ### 3. กด Build Now เพื่อเริ่มรัน Item จากการตั้งค่าก่อนหน้า
 <img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/19.png" width="500"><br>
 ### 4. สามารถดูไฟล์ที่ดึงมาได้ที่เมนู Workspace
-<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/21.png" width="500"><br>
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/21.png" width="500"><br><br><br>
+
+
+## ทดสอบรันไฟล์ python จาก github
+### 1. ทำการติดตั้ง plugin ของ python ใน manage plugin
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/22.png" width="500"><br>
+### 2.การตั้งค่า 
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/23.png" width="500"><br>
+### 3. ในส่วนของ Build เพิ่ม Execute Windows batch command และเขียนคำสั่งรันไฟล์ python ตามภาพ จากนั้นกด Save
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/24.png" width="500"><br>
+### 4. เลือก Build now
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/25.png" width="500"><br>
+### 5. ดูผลการรันได้ที่ Console Output
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/26.png" width="500"><br><br><br>
+
+## ทดสอบ Script ด้วย Robotframework
+### 1. ติดตั้ง plugin Robot Framework
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/27.png" width="500"><br>
+### 2. ใส่ URL ของ Repository และ กด Add ในส่วนของ Credentials
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/28.png" width="500"><br>
+### 3. กรอก Username และ Password ของ Github แล้วกด Add
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/29.png" width="500"><br>
+### 4. เลือก Credentials ที่ Add เข้ามา
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/30.png" width="500"><br>
+### 5. ในส่วนของ Post-build Actions ใส่ Directory report file ของ robot file ที่เราทำการทดสอบ<br>และกำหนดค่า Thresholds ตามภาพ จากนั้นกด Save
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/31.png" width="500"><br>
+### 6. หลัง Build now จะได้ผลลัพธ์ดังภาพ
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/32.png" width="500"><br>
+<img src="https://github.com/thanawat4115/Assignment-1/blob/main/image_jenkins/33.png" width="500"><br>
